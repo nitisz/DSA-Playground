@@ -1,3 +1,4 @@
+import java.util.Arrays;
 import java.util.Scanner;
 
 public class Code2 {
@@ -15,9 +16,25 @@ public class Code2 {
             arr[i] = in.nextInt();
         }
 
-        for (int i = 0; i < arr.length; i++) {
-            System.out.print(arr[i] + "  ");
+//        for (int i = 0; i < arr.length; i++) {
+//            System.out.print(arr[i] + "  ");
+//        }
+
+
+        // for-each loop
+        for(int num : arr) { // for every num in the array print the element
+            System.out.print(num + " "); // here num represents element of the array
         }
+
+        // array of an object
+        String[] str = new String[4];
+        for (int i = 0; i < str.length; i++) {
+            str[i] = in.next();
+        }
+
+        System.out.println(Arrays.toString(str));
 
     }
 }
+
+
