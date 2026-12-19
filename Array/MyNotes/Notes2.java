@@ -25,37 +25,7 @@
         System.out.println(Arrays.toString(str));
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+5. Arrays passing in function  - in code
 
 
  */
